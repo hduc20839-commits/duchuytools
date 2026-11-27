@@ -1,0 +1,26 @@
+{
+  "name": "tự ghi",
+  "version": "1.0.0",
+  "description": "AI Ensemble Super Predictor cho trò chơi Sicbo/Tài Xỉu.",
+  "main": "tên file của m.js",
+  "type": "module",
+  "scripts": {
+    "start": "node tên file.js",
+    "dev": "node tên file.js"
+  },
+  "keywords": [
+    "sicbo",
+    "taixiu",
+    "fastify",
+    "nodejs",
+    "ai",
+    "machine-learning"
+  ],
+  "author": "duchuy",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^8.5.0",
+    "fastify": "^4.25.2",
+    "node-fetch": "^3.3.2"
+  }
+}
