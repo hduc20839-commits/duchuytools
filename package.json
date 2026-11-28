@@ -1,26 +1,29 @@
 {
-  "name": "tự ghi",
+  "name": "b52-taixiu-server",
   "version": "1.0.0",
-  "description": "AI Ensemble Super Predictor cho trò chơi Sicbo/Tài Xỉu.",
-  "main": "tên file của m.js",
-  "type": "module",
+  "description": "Server lấy dữ liệu Tài Xỉu B52",
+  "main": "tên file.js",
   "scripts": {
-    "start": "node tên file.js",
-    "dev": "node tên file.js"
+    "start": "node tên duchuytools.js",
+    "dev": "nodemon tên duchuytools.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=16.0.0"
   },
   "keywords": [
-    "sicbo",
     "taixiu",
-    "fastify",
-    "nodejs",
-    "ai",
-    "machine-learning"
+    "b52",
+    "express",
+    "api"
   ],
-  "author": "duchuy",
-  "license": "ISC",
-  "dependencies": {
-    "@fastify/cors": "^8.5.0",
-    "fastify": "^4.25.2",
-    "node-fetch": "^3.3.2"
-  }
+  "author": "",
+  "license": "ISC"
 }
